@@ -1,0 +1,40 @@
+# Text source and configuration; this repository intentionally does not use LFS.
+* text=auto
+*.uproject text eol=lf
+*.uplugin text eol=lf
+*.ini text eol=lf
+*.cs text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+*.md text eol=lf
+# Binary Unreal assets, media, models and fonts
+*.uasset binary
+*.umap binary
+*.ubulk binary
+*.uexp binary
+*.uptnl binary
+*.mp4 binary
+*.mov binary
+*.avi binary
+*.wmv binary
+*.mkv binary
+*.webm binary
+*.mp3 binary
+*.wav binary
+*.ogg binary
+*.flac binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tga binary
+*.tif binary
+*.tiff binary
+*.bmp binary
+*.exr binary
+*.hdr binary
+*.fbx binary
+*.obj binary
+*.blend binary
+*.glb binary
+*.gltf binary
+*.woff2 binary
